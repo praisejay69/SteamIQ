@@ -128,7 +128,7 @@ Readings are analysed per session and are not stored by the backend. Logbook pho
 ## Team
 
 - **Praise Obiora**: Full-stack development and AI integration ([@praisejay69](https://github.com/praisejay69))
-- **Akinwunmi Wiqoya**: Product Strategy
+- **Akinwunmi Wiqoyah**: Product Strategy
 - **Opeyemi Oduniyi**: UI/UX Design
 
 ## Acknowledgements
