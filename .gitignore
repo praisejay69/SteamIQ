@@ -1,0 +1,29 @@
+# dependencies
+node_modules/
+
+# Next.js build output
+.next/
+out/
+
+# secrets
+.env
+.env.*
+!.env.example
+
+# Python backend
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# vector store / local data
+chroma*/
+*.sqlite3
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# vendor manual (copyrighted, supply your own)
+backend/manual.pdf
+backend/manual.txt

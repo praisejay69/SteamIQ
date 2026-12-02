@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+backend/venv/
+
+# Environment variables (NEVER commit)
+.env
+backend/.env
+
+# Next.js build
+.next/
+
+# Python
+__pycache__/
+*.pyc
+
+# Chroma database (large, rebuild from manual)
+backend/chroma_db/
+
+# Manual text (rebuild with ocr_manual.py)
+backend/manual.txt
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# PDF manual (too large for git)
+backend/manual.pdf
