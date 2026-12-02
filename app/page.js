@@ -5,6 +5,8 @@ import { Upload, Send, Activity, AlertCircle, RotateCcw, Loader2, MessageSquare,
 import ReactMarkdown from 'react-markdown';
 import jsPDF from 'jspdf';
 
+const API_URL = process.env.NEXT_PUBLIC_API_URL || 'http://localhost:8000';
+
 export default function Home() {
   const [photoPreview, setPhotoPreview] = useState(null);
   const [result, setResult] = useState(null);
@@ -37,7 +39,7 @@ export default function Home() {
       const formData = new FormData();
       formData.append('photo', file);
 
-      const response = await fetch('https://ripe-handhelds-scholar-laundry.trycloudflare.com/api/extract', {
+      const response = await fetch(`${API_URL}/api/extract`, {
         method: 'POST',
         body: formData,
       });
@@ -108,7 +110,7 @@ export default function Home() {
         payload.latestDiagnosis = result.diagnosis;
       }
 
-      const response = await fetch('https://ripe-handhelds-scholar-laundry.trycloudflare.com/api/chat', {
+      const response = await fetch(`${API_URL}/api/chat`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(payload),
